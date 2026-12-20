@@ -227,3 +227,31 @@ No NASA logo is used, and nothing here implies NASA endorsement.
 ## License
 
 MIT (see `LICENSE`). Third-party data and models keep their own licenses (above).
+
+---
+
+## WHY I MADE THIS
+
+Crew Mirror was built by Team SYS-ASTRO for NASA Space Apps Seoul 2026, for the challenge on health monitoring for astronauts. On a long mission you can't simply call a doctor, so the idea is a short daily camera check that compares each astronaut with their own baseline and works offline.
+
+## MY THOUGHTS
+
+*Drafted with Claude Code from my project notes, the code and the commit history. I will correct anything that doesn't sound like me.*
+
+*These are my own thoughts, not the whole team's.*
+
+**The limits made the idea better.** "No internet, no doctor, only a camera" sounds like a problem, but it forced the good decisions: everything runs in the browser, and the video never leaves it.
+
+**Comparing you with yourself is fairer than comparing you with an average.** Bodies are different, and in space every body changes. A personal baseline turns the question into "what changed?".
+
+**We had to be careful with words.** A hackathon rewards big claims. We wrote "patterns, never diagnoses" because a prototype that has not been tested on patients has no right to say more.
+
+**What I'm less sure about:** whether a tired, busy person would really do it every day. The best measurement is useless if nobody sits down for it.
+
+## RESEARCH: where this technology could go
+
+- **The need is real:** NASA describes one-way delays of up to 24 minutes on a Mars mission and no quick way home, so crews need more medical independence ([NASA technical report](https://ntrs.nasa.gov/citations/20240012999)).
+- **Cameras have limits:** heart-rate from video is studied for telehealth, but public datasets lean toward lighter skin, which leaves accuracy gaps ([npj Digital Medicine, 2025](https://doaj.org/article/d5ce85512e22454bbb8b485ebd378267)). Knee angles from one camera were off by about 15 degrees (RMSE) in one preprint ([BlazePose knee angles against goniometry (JMIR preprint, 2026)](https://preprints.jmir.org/preprint/102399)).
+- **Where it could go on Earth:** ships, Antarctic stations, mountain villages, people living alone, night-shift workers. All of them are far from a doctor in their own way.
+
+*Looked up on 20 December 2026. I read search summaries and abstracts, not every full paper. Ideas without a link are my own thinking, not findings.*
