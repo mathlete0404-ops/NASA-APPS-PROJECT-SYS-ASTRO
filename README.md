@@ -1,11 +1,5 @@
 # Crew Mirror
 
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
 Offline, camera-based health check for astronauts on long missions. Built by Team SYS-ASTRO for NASA Space Apps Seoul 2026.
 Challenge: *Create Health Monitoring Software for Astronauts on Space Missions*.
 
@@ -20,28 +14,6 @@ A few minutes a day in front of a laptop or tablet, Crew Mirror:
 - measures fatigue, fluid shift, balance, pain and recovery against **each astronaut's own baseline**,
 - explains **why** the body is changing in space, and
 - says **what to do next**, without needing Earth.
-
-<p align="center">
-  <img src="web/public/home/today.webp" alt="Today screen" width="200">
-  <img src="web/public/home/scan.webp" alt="Food package scan" width="200">
-  <img src="web/public/home/body.webp" alt="3D body screen" width="200">
-  <img src="web/public/home/plan.webp" alt="Today's plan screen" width="200">
-</p>
-
-<p align="center"><em>Today, food scan, 3D body and plan. Demo data.</em></p>
-
-## At a glance
-
-```mermaid
-flowchart LR
-    C["📷 Camera check<br/>a few minutes a day"] --> V["Browser<br/>video stays here"]
-    V -->|numbers only| B["Compare with your<br/>own baseline"]
-    B --> T{"Fixed rules"}
-    T --> N["Fine"]
-    T --> W["Watch"]
-    T --> A["Act"]
-    B -->|poor measurement| X["No data"]
-```
 
 ## What is implemented
 
